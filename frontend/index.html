@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selvarani V — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- HERO BANNER -->
+  <header id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-kicker">&#9733; PORTFOLIO &#9733;</p>
+      <h1 id="hero-name" class="hero-title">SELVARANI V</h1>
+      <div class="hero-rule-row">
+        <span></span>
+        <p id="hero-tagline">SOFTWARE DEVELOPER | WEB DEVELOPER | M.SC. CS</p>
+        <span></span>
+      </div>
+      <p id="hero-location" class="hero-sub">Ariyalur, Tamil Nadu</p>
+    </div>
+  </header>
+
+  <!-- STICKY NAV WITH CENTER MONOGRAM & DARK MODE TOGGLE -->
+  <nav class="navbar" aria-label="Primary Navigation">
+    <div class="nav-inner">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        &#9776;
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">OBJECTIVE</a></li>
+        <li><a href="#highlights">SUMMARY</a></li>
+        <li class="nav-brand-item">
+          <a href="#home" class="brand-box" id="brand-monogram" aria-label="Home">S</a>
+        </li>
+        <li><a href="#work">WORK &amp; CREDENTIALS</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark Mode" aria-pressed="false">
+        <span id="theme-icon">&#9790;</span>
+        <span id="theme-label">DARK MODE</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- INTRO & 4-COLUMN HOVER FLIP PILLARS -->
+  <section id="about" class="section light-section">
+    <div class="container narrow-center">
+      <h2 id="intro-headline" class="section-heading">I build reliable web applications.</h2>
+      <div class="squiggle" aria-hidden="true">&#12302;</div>
+      <p id="intro-objective" class="lead-copy">
+        M.Sc. Computer Science student seeking an entry-level Software Developer / Web
+        Developer role, where I can apply my skills in Python, SQL, PHP and web technologies
+        to build reliable applications while continuing to learn and grow.
+      </p>
+      <p class="flip-hint">Hover over any skill or work card to flip</p>
+    </div>
+
+    <div class="container pillars-grid" id="pillars-grid"></div>
+  </section>
+
+  <!-- DEEP NAVY FEATURE & 3x3 BADGE MATRIX -->
+  <section id="highlights" class="section navy-band">
+    <div class="container navy-grid">
+      <div class="navy-copy">
+        <h2 id="navy-heading">Building practical software &amp; web solutions</h2>
+        <p id="navy-desc-1"></p>
+        <p id="navy-desc-2"></p>
+        <a href="#contact" class="btn-outline-sky">CONTACT ME</a>
+      </div>
+      <div class="badge-matrix" id="badge-matrix" aria-label="Key Credentials and Skills"></div>
+    </div>
+  </section>
+
+  <!-- QUOTE CAROUSEL -->
+  <section class="section quote-section" aria-label="Competency Highlights">
+    <div class="container narrow-center">
+      <blockquote id="quote-text" class="quote-text"></blockquote>
+      <p id="quote-author" class="quote-author"></p>
+      <div class="quote-dots" id="quote-dots" role="tablist" aria-label="Select Quote"></div>
+    </div>
+  </section>
+
+  <!-- FILTERABLE HOVER FLIP CARDS -->
+  <section id="work" class="section light-section work-section">
+    <div class="container">
+      <h2 class="section-heading">Work &amp; Credentials</h2>
+      <div class="squiggle" aria-hidden="true">&#12302;</div>
+
+      <div class="filter-tabs" id="filter-tabs" role="tablist" aria-label="Filter Portfolio Items">
+        <button class="filter-btn active" data-category="ALL" role="tab">ALL</button>
+        <button class="filter-btn" data-category="PROJECTS" role="tab">PROJECTS</button>
+        <button class="filter-btn" data-category="EDUCATION" role="tab">EDUCATION</button>
+        <button class="filter-btn" data-category="CERTIFICATIONS" role="tab">CERTIFICATIONS</button>
+        <button class="filter-btn" data-category="ACHIEVEMENTS" role="tab">ACHIEVEMENTS</button>
+      </div>
+
+      <div class="cards-grid" id="cards-grid"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION (FASTAPI POST /api/contact) -->
+  <section id="contact" class="section contact-section">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2 class="section-heading left-align">Get in Touch</h2>
+        <p class="contact-sub">
+          Open to entry-level Software Developer and Web Developer opportunities.
+        </p>
+        <ul class="contact-list" id="contact-details"></ul>
+      </div>
+
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Your Name</label>
+            <input id="name" name="name" type="text" required placeholder="Enter your name" />
+          </div>
+          <div class="form-field">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com" />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" required placeholder="Role or inquiry subject" />
+        </div>
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required placeholder="Write your message..."></textarea>
+        </div>
+        <button type="submit" class="btn-navy" id="contact-submit">SEND MESSAGE</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p id="footer-copy">&copy; 2026 Selvarani V. All rights reserved.</p>
+      <div class="footer-links" id="footer-links"></div>
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
